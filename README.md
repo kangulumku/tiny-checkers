@@ -30,7 +30,7 @@ MAKEFUN_ENV_URL=<env-url> python3.13 main.py
 | 5 | 1018 | 4-13-7 | 132 s |
 | 6 | 1040 | 2-14-8 | 149 s |
 
-Mean Elo 1033 over 7 practice trials; no time losses. Mean Elo beats the house baseline checkers-lite (796) by +239.
+Mean Elo 1033 over 7 practice trials; no time losses. Mean Elo beats the house baseline checkers-lite (796) by +237. Paired lead over trials 0–3: +239 (90% interval [+122, +356]).
 
 ---
 
